@@ -1,0 +1,68 @@
+Notes - Website Pages and Their Functions
+
+List of all files in the project:
+- account_login.php
+- admin_dashboard.php
+- change_password.php
+- config.php
+- create_account.php
+- dashboard.css
+- dashboard.php
+- edit_profile.php
+- logout.php
+- style.css
+- text.txt
+
+Navigation:
+- Login
+- Create Account
+- Admin Dashboard
+- User Dashboard
+- Edit Profile
+- Change Password
+- Logout
+
+account_login.php
+Login page for users and admins.
+  * Allows users to log in using phone or email and password.
+  * Select user role (normal user or admin) before login.
+  * Redirects to appropriate dashboard based on role.
+  * Link to create a new account if the user is not registered.
+
+create_account.php
+Registration page to create new user or admin accounts.
+  * User selects account type (normal or admin).
+  * Enter full name, phone, email, and password.
+  * Validates if phone or email already exists before registration.
+  * On successful registration, redirects to login page.
+
+admin_dashboard.php
+Dashboard page for admin users.
+  * Restricted to logged-in admins only.
+  * Contains navigation links (Dashboard, Users List, Settings).
+  * Allows admin to manage users and site settings (links not implemented).
+  * Logout option present.
+
+dashboard.php
+User dashboard for logged-in normal users.
+  * Displays user's profile picture, name, phone, and email.
+  * Links to logout, edit profile, and change password pages.
+  * Accessible only by authenticated users.
+
+edit_profile.php
+Page to edit user profile information.
+  * Edit full name and email address.
+  * Phone number is displayed but not editable.
+  * Option to upload or change profile photo.
+  * Updates profile data and reflects changes in session.
+
+change_password.php
+Allows logged-in users to change their account password.
+  * Require old password verification before update.
+  * New password must be confirmed by typing twice.
+  * On successful update, user is logged out to login again.
+
+logout.php
+Logs out the current user by destroying session.
+  * Clears all session data.
+  * Redirects to the login page.
